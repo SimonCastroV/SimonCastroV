@@ -1,7 +1,7 @@
 <h1 align="center">Simón Castro Valencia</h1>
 
 <p align="center">
-  Fundador de <b>SianDev</b> · Ingeniería de Sistemas en EAFIT<br>
+  Fundador de <b>SianDevs</b> · Ingeniería de Sistemas en EAFIT<br>
   Construyo software que pone a trabajar juntos los sistemas de una empresa:<br>
   automatizaciones, sistemas a la medida e inteligencia artificial aplicada.
 </p>
@@ -14,7 +14,7 @@
 
 ### Lo que estoy construyendo
 
-**[SianDev](https://github.com/SimonCastroV) — Software Studio.** Consultoría tecnológica, automatizaciones y software a la medida para empresas en Colombia y Estados Unidos.
+**[SianDevs](https://github.com/SimonCastroV) — Software Studio.** Consultoría tecnológica, automatizaciones y software a la medida para empresas en Colombia y Estados Unidos.
 
 **Klasia** *(privado)* — Plataforma académica para colegios públicos de Colombia. Un solo sistema para muchos colegios, pero cada uno con su subdominio, su marca y sus datos aislados a nivel de base de datos (PostgreSQL con Row-Level Security). NestJS, Next.js (PWA), Prisma, Redis.
 
